@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "groklink-os"
-version = "3.9.2"
+version = "3.9.3"
 description = "GrokLink OS PC bridge - RPC, multi-LLM signal observability, skill craft"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -18,6 +18,11 @@ dependencies = [
 [project.optional-dependencies]
 serial = ["pyserial>=3.5"]
 dev = ["pytest>=7.0", "pyserial>=3.5"]
+
+[project.urls]
+Homepage = "https://groklink.jonbailey.xyz/"
+Repository = "https://github.com/Pitchfork-and-Torch/GrokLink-OS"
+Issues = "https://github.com/Pitchfork-and-Torch/GrokLink-OS/issues"
 
 [project.scripts]
 groklink-os = "groklink_os.cli:app"

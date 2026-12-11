@@ -4,8 +4,8 @@
 **Landing:** https://groklink.jonbailey.xyz/  
 **Source / primary product URL:** https://github.com/Pitchfork-and-Torch/GrokLink-OS  
 **Org:** Pitchfork-and-Torch  
-**Last reviewed:** 2026-09-17  
-**Latest version:** 3.9.2 (host/CI honesty; device DFU not recut)  
+**Last reviewed:** 2026-12-10  
+**Latest version:** 3.9.3 (docs and site polish; host/CI behavior unchanged from 3.9.1; device DFU not recut)  
 **Landing hub:** interactive architecture explorer, safety policy simulator, skills/agent/vault demos, quickstart wizard (browser education only; no live RF)
 
 ## Citation-ready one-liner
@@ -15,7 +15,8 @@ GrokLink OS is a free, open-source, from-scratch research operating system for S
 - **What is GrokLink OS?** A native research RTOS that owns kernel, HAL, drivers, services, GUI, and safety path end-to-end for portable multi-radio labs.
 - **Is it a Flipper Zero fork?** No. Not an overlay on Flipper Zero, Momentum, or Unleashed. GrokLink-Firmware v2.x was a Furi overlay; GrokLink OS 3.x is a separate native OS.
 - **Who is it for?** Authorized researchers and educators on equipment they own or are explicitly authorized to operate. Unauthorized RF/IR/RFID/NFC/access interference may be illegal.
-- **Version / license?** **3.9.2**  |  MIT. Public cut is host/CI honesty. Device DFU is not recut (last packaged OsRadio is v3.8.0).
+- **Version / license?** **3.9.3**  |  MIT. Public cut is a docs and site polish on host/CI honesty. Device DFU is not recut (last packaged OsRadio is v3.8.0).
+- **What is new in 3.9.3?** Landing keyboard focus, higher contrast on the network label, mobile menu closes after a section link, and the roadmap labels the USB-stable field unit as v3.7.0. Bridge readme and package homepage match the live site. No firmware or host behavior change. No OTA.
 - **What is new in 3.9.2?** Host/CI honesty: GLKFS file CRC on read, streaming append, table CRC fail stays corrupt (no reformat), honest SD probe (`host_sim` / `no_card` / ...), BLE tick is a no-op (`tx`/`advertising`/`ipcc` false), PC bridge skips USB banners and takes the first JSON object, Bench fails closed without hanging a TUI. GLK1 lab codec tests for truncated/CRC/invalid hex. No OTA.
 - **USB identity?** App CDC `VID_0483` / `PID_5740`, product string GrokLink OS; DFU remains `0483:DF11`.
 - **Where is the code?** https://github.com/Pitchfork-and-Torch/GrokLink-OS

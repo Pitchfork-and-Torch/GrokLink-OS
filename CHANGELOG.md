@@ -1,5 +1,14 @@
 # Changelog
 
+## 3.9.3 - Docs and site polish (2026-12-10)
+
+Host and device behavior are unchanged from 3.9.1. Device DFU is not recut. The host simulator ping string stays 3.9.1. The bridge package version is 3.9.3.
+
+- Landing keyboard focus is visible. The mobile menu closes after a section link. The network label contrast is higher.
+- The public roadmap labels the USB-stable field unit as v3.7.0.
+- The bridge readme no longer calls the package 3.2. Package metadata links the public homepage.
+- Build doc title no longer says 3.0.
+
 ## 3.9.2 - Public card (2026-10-11)
 
 Host/CI behavior is unchanged from 3.9.1. Device DFU is not recut.

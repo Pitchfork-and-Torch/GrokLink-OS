@@ -1,4 +1,4 @@
-# GrokLink OS - v3.7.x shipped  |  v3.8.0 shipped  |  v3.9.0 Field Card  |  v3.9.1 host/CI  |  v3.9.2 public card
+# GrokLink OS - v3.7.x shipped  |  v3.8.0 shipped  |  v3.9.0 Field Card  |  v3.9.1 host/CI  |  v3.9.2 public card  |  v3.9.3 site polish
 
 ## Shipped: v3.7.0 (USB-stable field unit)
 
@@ -47,6 +47,8 @@ Detail: [STORAGE.md](STORAGE.md)  |  [release-notes-v3.8.0.md](../release-notes-
 
 v3.9.2 reprints that same host/CI cut on the public card. It does not add device work.
 
+v3.9.3 is a docs and site polish on that same cut. It does not change host/CI behavior and does not recut DFU.
+
 | Work | Status |
 |------|--------|
 | GLKFS on host card image | **Done** (remount + CRC-on-read + streaming append) |
@@ -54,7 +56,7 @@ v3.9.2 reprints that same host/CI cut on the public card. It does not add device
 | BLE status channel | **Done** (skeleton; tick is a no-op; not GATT) |
 | Ed25519 skill verify | **Host/CI only** (device keeps FNV) |
 | Bench Desktop | **Done** (observe-only; fail-closed; not Orbit) |
-| CI host tests only | **Done** (device DFU remains human-gated; 3.9.2 does not recut DFU) |
+| CI host tests only | **Done** (device DFU remains human-gated; 3.9.3 does not recut DFU) |
 | USB soak automation | **Done** (`tools/usb_soak.ps1`, SKIP if no device) |
 
 Last packaged OsRadio remains `GrokLink-OS-v3.8.0-radio.dfu` until a human `build_dfu.ps1`.

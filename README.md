@@ -1,4 +1,4 @@
-﻿# GrokLink OS
+# GrokLink OS
 
 <p align="center">
   <img src="docs/assets/logo.jpg" alt="GrokLink OS logo" width="160"/>
@@ -8,7 +8,7 @@
 
 [![Live](https://img.shields.io/badge/live-groklink.jonbailey.xyz-00e5a0)](https://groklink.jonbailey.xyz/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-cyan.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-3.9.2-blue.svg)](VERSION)
+[![Version](https://img.shields.io/badge/version-3.9.3-blue.svg)](VERSION)
 [![Release](https://img.shields.io/github/v/release/Pitchfork-and-Torch/GrokLink-OS)](https://github.com/Pitchfork-and-Torch/GrokLink-OS/releases/latest)
 
 > **Not an overlay, not a fork, and not a patch** on official Flipper Zero / Momentum / Unleashed firmware.
@@ -39,15 +39,17 @@ I_WILL_USE_ONLY_AUTHORIZED_TARGETS
 
 ---
 
-## Latest: v3.9.2 - public card
+## Latest: v3.9.3 - docs and site polish
 
-3.9.2 refreshes the product infographic, architecture card, and version stamps. Host/CI behavior is unchanged from 3.9.1.
+3.9.3 corrects public docs and the landing page. Host and device behavior are unchanged from 3.9.1.
 
-Public cut remains **host/CI honesty**. GLKFS file CRC, streaming append, honest SD probe, BLE tick no-op, PC bridge skips USB banners. Bench fails closed without hanging a TUI.
+- Landing keyboard focus is visible, and the mobile menu closes after a section link.
+- The public roadmap labels the USB-stable field unit as v3.7.0.
+- The bridge readme no longer calls the package 3.2. Package metadata links the public homepage.
 
 This tag does **not** recut DFU. Last packaged OsRadio is `GrokLink-OS-v3.8.0-radio.dfu`. v3.9.0 named a v3.9.0 DFU path but did not attach one. Device silicon stays at the last human flash.
 
-Card refresh: [release-notes-v3.9.2.md](release-notes-v3.9.2.md). Host/CI cut: [release-notes-v3.9.1.md](release-notes-v3.9.1.md). Field Card track: [release-notes-v3.9.0.md](release-notes-v3.9.0.md).
+Notes: [release-notes-v3.9.3.md](release-notes-v3.9.3.md). Prior card: [release-notes-v3.9.2.md](release-notes-v3.9.2.md). Host/CI cut: [release-notes-v3.9.1.md](release-notes-v3.9.1.md).
 
 ## v3.8.0 - Storage, Skills & Persistent Autonomy
 
@@ -84,11 +86,11 @@ groklink-os lab casefile --dir cases/ENG-001 --title "passive baseline" --hypoth
 ## Architecture
 
 <p align="center">
-  <img src="docs/assets/product-infographic.png" alt="GrokLink OS 3.9.2 host/CI honesty product infographic" width="100%"/>
+  <img src="docs/assets/product-infographic.png" alt="GrokLink OS product infographic" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="docs/assets/architecture-infographic.jpg" alt="GrokLink OS 3.9.2 host/CI honesty architecture" width="100%"/>
+  <img src="docs/assets/architecture-infographic.jpg" alt="GrokLink OS architecture diagram" width="100%"/>
 </p>
 
 ```
@@ -116,7 +118,7 @@ Field report (v3.7.0 silicon): [docs/lab/FIELD_REPORT_v3.7.0.md](docs/lab/FIELD_
 
 ```powershell
 .\tools\flash_os_dfu_only.ps1 -DfuPath dist\dfu\GrokLink-OS-v3.8.0-radio.dfu
-# 3.9.2 does not recut DFU. Human-gated: tools\build_dfu.ps1 -Profile OsRadio
+# 3.9.3 does not recut DFU. Human-gated: tools\build_dfu.ps1 -Profile OsRadio
 # or: qFlipper-cli firmware path\to\GrokLink-OS-v3.8.0-radio.dfu
 ```
 

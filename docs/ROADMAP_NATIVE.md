@@ -6,7 +6,7 @@ as a runtime (optional board compatibility only).
 
 ---
 
-## Current state (2026-10-11) - v3.9.2 public card of the v3.9.1 host/CI cut (device DFU not recut)
+## Current state (2026-12-10) - v3.9.3 docs and site polish on the v3.9.1 host/CI cut (device DFU not recut)
 
 | Layer | Status |
 |-------|--------|
