@@ -1,6 +1,6 @@
-﻿"""GrokLink OS PC bridge - RPC, signal observability, skill craft."""
+"""GrokLink OS PC bridge - RPC, signal observability, skill craft."""
 
-__version__ = "3.9.2"
+__version__ = "3.9.3"
 EDU_ACK = "I_WILL_USE_ONLY_AUTHORIZED_TARGETS"
 # Product posture (also returned on device RPC status when firmware supports it)
 NOT_MEDICAL_DEVICE = True

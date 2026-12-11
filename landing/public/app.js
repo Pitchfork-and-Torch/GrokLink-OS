@@ -971,7 +971,7 @@
   /* ===================== Roadmap ===================== */
   var ROADMAP = [
     {
-      ver: 'v3.8.0',
+      ver: 'v3.7.0',
       status: 'shipped',
       title: 'USB-stable field unit',
       items: ['USB-first boot + CDC GrokRPC', 'CC1101 light RX', 'ST7567 GUI', 'multi-LLM observe'],
@@ -1009,6 +1009,18 @@
         'Honest SD probe (host_sim / no_card); never a fake RAM disk',
         'BLE tick no-op; tx/advertising/ipcc false',
         'PC bridge skips USB banners; Bench fails closed',
+        'Device DFU not recut (last packaged OsRadio v3.8.0)',
+      ],
+    },
+    {
+      ver: 'v3.9.3',
+      status: 'shipped',
+      title: 'Docs and site polish',
+      items: [
+        'Public version stamps print 3.9.3',
+        'Roadmap labels the USB-stable field unit as v3.7.0',
+        'Keyboard focus and mobile menu close after a section link',
+        'Bridge readme and package homepage match the live site',
         'Device DFU not recut (last packaged OsRadio v3.8.0)',
       ],
     },
@@ -1110,6 +1122,18 @@
     toggle.addEventListener('click', function () {
       var open = nav.classList.toggle('open');
       toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.addEventListener('click', function (ev) {
+      var t = ev.target;
+      if (!t || !t.closest || !t.closest('a')) return;
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+    });
+    document.addEventListener('keydown', function (ev) {
+      if (ev.key !== 'Escape' || !nav.classList.contains('open')) return;
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.focus();
     });
   }
 

@@ -15,7 +15,7 @@ from groklink_os import EDU_ACK, __version__
 from groklink_os.rpc.client import list_serial_ports, open_client
 
 DFU_HINT = (
-    "Human-gated DFU: do not flash from a Grok TUI job. 3.9.2 does not recut DFU.\n"
+    f"Human-gated DFU: this {__version__} package does not recut DFU.\n"
     "  Last packaged OsRadio: dist\\dfu\\GrokLink-OS-v3.8.0-radio.dfu\n"
     "  Field Card on silicon needs a human build+flash (no OTA).\n"
     "  powershell -File tools\\build_dfu.ps1 -Profile OsRadio\n"
@@ -76,7 +76,7 @@ def main() -> None:
         return
 
     root = tk.Tk()
-    root.title("GrokLink Bench 3.9.2 host/CI")
+    root.title(f"GrokLink Bench {__version__}")
     root.geometry("640x520")
 
     frm = ttk.Frame(root, padding=10)

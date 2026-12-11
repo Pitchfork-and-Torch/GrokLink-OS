@@ -1,4 +1,4 @@
-# Storage - GrokLink OS v3.9 Field Card (host/CI 3.9.2)
+# Storage - GrokLink OS v3.9 Field Card (public 3.9.3)
 
 Crash-safe, host-first storage for skills, missions, vault, logs, and resume state.
 

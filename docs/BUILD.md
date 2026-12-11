@@ -1,4 +1,4 @@
-# Build & Flash - GrokLink OS 3.0
+# Build & Flash
 
 ## Host simulation (primary development)
 

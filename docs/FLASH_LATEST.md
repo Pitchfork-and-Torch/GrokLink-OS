@@ -1,6 +1,6 @@
 # Flash GrokLink OS (human-gated)
 
-v3.9.2 is a **host/CI honesty** cut. It does **not** recut DFU. No OTA.
+v3.9.3 is a docs and site polish on the **host/CI honesty** cut. It does **not** recut DFU. No OTA. Host and device behavior are unchanged from 3.9.1.
 
 Last packaged OsRadio in this tree:
 
@@ -46,7 +46,7 @@ groklink-os storage-status
 groklink-os ble-status
 ```
 
-Host-sim (no device) reports bridge **3.9.2**. Flashed silicon reports whatever image was last burned.
+Host-sim (no device) reports bridge package **3.9.3**. The simulator ping string stays **3.9.1** because this cut does not recut firmware. Flashed silicon reports whatever image was last burned.
 
 ## Recover stock Flipper
 

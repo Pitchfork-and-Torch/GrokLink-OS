@@ -162,6 +162,9 @@ code {
   color: var(--muted);
   padding: 0.4rem 0.65rem;
   border-radius: 999px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
 }
 .nav-links a:hover,
 .nav-links a.active {
@@ -242,10 +245,15 @@ h1 {
   font-weight: 700;
   letter-spacing: -0.02em;
   line-height: 1.08;
-  background: linear-gradient(90deg, #fff 0%, var(--cyan) 55%, var(--blue-soft) 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: #f8fafc;
+}
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  h1 {
+    background: linear-gradient(90deg, #fff 0%, var(--cyan) 55%, var(--blue-soft) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
 }
 .tagline {
   margin: 1rem auto 0;
@@ -1047,4 +1055,30 @@ footer.site-footer a { color: var(--cyan-dim); }
   .stat-row { grid-template-columns: 1fr 1fr; }
   .wrap { padding: 1.1rem 1rem 3rem; }
   .skills-grid { grid-template-columns: 1fr; }
+}
+
+.skip-link {
+  position: fixed;
+  left: 0.75rem;
+  top: 0.75rem;
+  z-index: 300;
+  padding: 0.6rem 0.9rem;
+  background: #0c1220;
+  color: #ecfeff;
+  border: 2px solid #22d3ee;
+  border-radius: 8px;
+  transform: translateY(-200%);
+}
+.skip-link:focus {
+  transform: none;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+summary:focus-visible,
+.nav-toggle:focus-visible {
+  outline: 2px solid #67e8f9;
+  outline-offset: 3px;
 }

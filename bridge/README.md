@@ -1,6 +1,8 @@
 # GrokLink OS PC Bridge
 
-Python package for **GrokLink OS 3.2** (native RTOS) - JSON RPC, multi-LLM signal observability, skill craft.
+Python package for the GrokLink OS PC bridge (version matches the repo VERSION file) - JSON RPC, multi-LLM signal observability, skill craft.
+
+Public site: https://groklink.jonbailey.xyz/
 
 ```powershell
 cd bridge

@@ -6,12 +6,12 @@ description: >
   beacon encode/decode, educational replay demo, rolling-code concept education
   (never prediction), adaptive firmware sync, edu-ack, passive SubGHz RX, skill
   craft, human-gated confirms. Authorized RF research only. Differentiator:
-  native GrokLink OS 3.9.2 host/CI (Field Card track; DFU not recut) with USB-stable GrokRPC, GLKFS/storage-backed skills/vault,
+  native GrokLink OS 3.9.3 (Field Card track; DFU not recut) with USB-stable GrokRPC, GLKFS/storage-backed skills/vault,
   calibrated observations, and owned-lab codec.
   Triggers: /groklink-os, "lab beacon", "GLK1", "rolling code education",
   "observe signals", "noise floor", "signal world", "flash groklink".
 metadata:
-  short-description: "GrokLink OS bridge + lab codec education (v3.9.2 host/CI)"
+  short-description: "GrokLink OS bridge + lab codec education (v3.9.3)"
   tags: ["groklink", "firmware", "subghz", "openai", "tools", "observability", "safety", "rpc"]
   priority: 35
   required-tools: []

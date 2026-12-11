@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>GrokLink OS 3.9.2 host/CI honesty - Living research hub for multi-radio RTOS</title>
-  <meta name="description" content="GrokLink OS 3.9.2 host/CI honesty: GLKFS CRC, streaming append, honest SD probe, BLE no-op, PC bridge. Device DFU not recut. Native STM32WB55 RTOS - not a Flipper fork. MIT. Authorized research only." />
+  <title>GrokLink OS 3.9.3 - Living research hub for multi-radio RTOS</title>
+  <meta name="description" content="GrokLink OS 3.9.3: docs and site polish on the host/CI honesty cut. Device DFU not recut. Native STM32WB55 RTOS, not a Flipper fork. MIT. Authorized research only." />
   <meta name="robots" content="index,follow,max-image-preview:large" />
   <meta name="author" content="Pitchfork-and-Torch" />
   <meta name="theme-color" content="#070b14" />
@@ -15,39 +15,40 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="GrokLink OS" />
   <meta property="og:locale" content="en_US" />
-  <meta property="og:title" content="GrokLink OS 3.9.2 host/CI honesty - Living research hub" />
+  <meta property="og:title" content="GrokLink OS 3.9.3 - Living research hub" />
   <meta property="og:description" content="Interactive architecture, safety policy simulator, skills and vault demos. USB-stable native multi-radio RTOS. Not a Flipper fork. MIT." />
   <meta property="og:url" content="https://groklink.jonbailey.xyz/" />
-  <meta property="og:image" content="https://groklink.jonbailey.xyz/assets/share-card.jpg?v=3.9.2" />
-  <meta property="og:image:secure_url" content="https://groklink.jonbailey.xyz/assets/share-card.jpg?v=3.9.2" />
+  <meta property="og:image" content="https://groklink.jonbailey.xyz/assets/share-card.jpg?v=3.9.3" />
+  <meta property="og:image:secure_url" content="https://groklink.jonbailey.xyz/assets/share-card.jpg?v=3.9.3" />
   <meta property="og:image:type" content="image/jpeg" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="GrokLink OS 3.9.2 host/CI honesty living research hub" />
+  <meta property="og:image:width" content="3200" />
+  <meta property="og:image:height" content="1800" />
+  <meta property="og:image:alt" content="GrokLink OS 3.9.3 living research hub share card" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="GrokLink OS 3.9.2 host/CI honesty - Living research hub" />
+  <meta name="twitter:title" content="GrokLink OS 3.9.3 - Living research hub" />
   <meta name="twitter:description" content="Interactive safety, architecture, skills demos. Open source MIT. Authorized lab only." />
-  <meta name="twitter:image" content="https://groklink.jonbailey.xyz/assets/share-card.jpg?v=3.9.2" />
-  <meta name="twitter:image:alt" content="GrokLink OS 3.9.2 host/CI honesty share card" />
+  <meta name="twitter:image" content="https://groklink.jonbailey.xyz/assets/share-card.jpg?v=3.9.3" />
+  <meta name="twitter:image:alt" content="GrokLink OS 3.9.3 living research hub share card" />
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"GrokLink OS","applicationCategory":"DeveloperApplication","operatingSystem":"STM32WB55, host simulator","softwareVersion":"3.9.2","license":"https://opensource.org/licenses/MIT","url":"https://groklink.jonbailey.xyz/","image":"https://groklink.jonbailey.xyz/assets/share-card.jpg?v=3.9.2","downloadUrl":"https://github.com/Pitchfork-and-Torch/GrokLink-OS/releases/latest","codeRepository":"https://github.com/Pitchfork-and-Torch/GrokLink-OS","sameAs":["https://github.com/Pitchfork-and-Torch/GrokLink-OS","https://groklink.jonbailey.xyz/"],"description":"From-scratch research RTOS for portable multi-radio hardware with stable USB CDC GrokRPC, safety-gated passive RF agent, multi-LLM signal observability, and PC bridge. Not a Flipper firmware fork.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"Pitchfork-and-Torch","url":"https://github.com/Pitchfork-and-Torch"}}
+  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"GrokLink OS","applicationCategory":"DeveloperApplication","operatingSystem":"STM32WB55, host simulator","softwareVersion":"3.9.3","license":"https://opensource.org/licenses/MIT","url":"https://groklink.jonbailey.xyz/","image":"https://groklink.jonbailey.xyz/assets/share-card.jpg?v=3.9.3","downloadUrl":"https://github.com/Pitchfork-and-Torch/GrokLink-OS/releases/latest","codeRepository":"https://github.com/Pitchfork-and-Torch/GrokLink-OS","sameAs":["https://github.com/Pitchfork-and-Torch/GrokLink-OS","https://groklink.jonbailey.xyz/"],"description":"From-scratch research RTOS for portable multi-radio hardware with stable USB CDC GrokRPC, safety-gated passive RF agent, multi-LLM signal observability, and PC bridge. Not a Flipper firmware fork.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"Pitchfork-and-Torch","url":"https://github.com/Pitchfork-and-Torch"}}
   </script>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is GrokLink OS?","acceptedAnswer":{"@type":"Answer","text":"GrokLink OS is a from-scratch research operating system for portable multi-radio hardware. It owns its kernel, HAL, drivers, services, GUI, and safety path end-to-end."}},{"@type":"Question","name":"Is GrokLink OS a Flipper Zero fork?","acceptedAnswer":{"@type":"Answer","text":"No. It is a native OS, not an overlay or patch on Flipper Zero, Momentum, or Unleashed firmware."}},{"@type":"Question","name":"Who is GrokLink OS for?","acceptedAnswer":{"@type":"Answer","text":"Authorized researchers and educators working on equipment they own or are explicitly authorized to operate on."}},{"@type":"Question","name":"Where is the source code?","acceptedAnswer":{"@type":"Answer","text":"Open source on GitHub at https://github.com/Pitchfork-and-Torch/GrokLink-OS under the MIT license."}},{"@type":"Question","name":"What is the latest GrokLink OS version?","acceptedAnswer":{"@type":"Answer","text":"GrokLink OS 3.9.2 is a host/CI honesty cut: GLKFS CRC, streaming append, honest SD probe, BLE no-op, PC bridge. Device DFU is not recut. Not a Flipper fork."}},{"@type":"Question","name":"How do I flash GrokLink OS?","acceptedAnswer":{"@type":"Answer","text":"Enter STM32 DFU (hold BACK+OK while plugging USB), then install the latest GrokLink-OS radio DFU. After reboot open USB serial at 230400 baud and use GrokRPC JSON."}},{"@type":"Question","name":"Does GrokLink OS work with qFlipper?","acceptedAnswer":{"@type":"Answer","text":"qFlipper can flash DFU in bootloader mode. It cannot manage GrokLink OS like Flipper firmware because GrokLink uses GrokRPC JSON instead of Flipper protobuf."}}]}
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is GrokLink OS?","acceptedAnswer":{"@type":"Answer","text":"GrokLink OS is a from-scratch research operating system for portable multi-radio hardware. It owns its kernel, HAL, drivers, services, GUI, and safety path end-to-end."}},{"@type":"Question","name":"Is GrokLink OS a Flipper Zero fork?","acceptedAnswer":{"@type":"Answer","text":"No. It is a native OS, not an overlay or patch on Flipper Zero, Momentum, or Unleashed firmware."}},{"@type":"Question","name":"Who is GrokLink OS for?","acceptedAnswer":{"@type":"Answer","text":"Authorized researchers and educators working on equipment they own or are explicitly authorized to operate on."}},{"@type":"Question","name":"Where is the source code?","acceptedAnswer":{"@type":"Answer","text":"Open source on GitHub at https://github.com/Pitchfork-and-Torch/GrokLink-OS under the MIT license."}},{"@type":"Question","name":"What is the latest GrokLink OS version?","acceptedAnswer":{"@type":"Answer","text":"GrokLink OS 3.9.3 is a docs and site polish on the host/CI honesty cut. Device DFU is not recut. Not a Flipper fork."}},{"@type":"Question","name":"How do I flash GrokLink OS?","acceptedAnswer":{"@type":"Answer","text":"Enter STM32 DFU (hold BACK+OK while plugging USB), then install the latest GrokLink-OS radio DFU. After reboot open USB serial at 230400 baud and use GrokRPC JSON."}},{"@type":"Question","name":"Does GrokLink OS work with qFlipper?","acceptedAnswer":{"@type":"Answer","text":"qFlipper can flash DFU in bootloader mode. It cannot manage GrokLink OS like Flipper firmware because GrokLink uses GrokRPC JSON instead of Flipper protobuf."}}]}
   </script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"WebSite","name":"GrokLink OS","url":"https://groklink.jonbailey.xyz/","description":"Native research RTOS for multi-radio hardware. Open source MIT.","publisher":{"@type":"Organization","name":"Pitchfork-and-Torch","url":"https://github.com/Pitchfork-and-Torch"}}
   </script>
-  <link rel="stylesheet" href="/hub.css?v=3.9.2" />
+  <link rel="stylesheet" href="/hub.css?v=3.9.3" />
 </head>
 <body data-product="groklink">
+<a class="skip-link" href="#content">Skip to content</a>
 
 <style id="jb-netstrip">
 .jb-network-strip{border-block:1px solid rgba(255,255,255,.08);background:rgba(6,8,14,.94);padding:.85rem 0}
 .jb-network-strip__inner{width:min(1120px,calc(100% - 2rem));margin-inline:auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.4rem 1.2rem}
-.jb-network-strip__label{font-size:.62rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.45)}
+.jb-network-strip__label{font-size:.62rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.82)}
 .jb-network-strip__list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.4rem 1rem;justify-content:center}
-.jb-network-strip a{font-size:.72rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.62);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.jb-network-strip a{font-size:.72rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.88);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
 .jb-network-strip a:hover,.jb-network-strip a:focus-visible{color:#a78bfa}
 .jb-network-strip a[aria-current="page"]{color:#a78bfa}
 .jb-lang-bar{display:flex;justify-content:flex-end;padding:.4rem 1rem;gap:.5rem;align-items:center}
@@ -94,7 +95,7 @@
 </label>
 </div>
 
-<div class="page">
+<div class="page" id="content">
   <div class="wrap">
     <nav class="nav site-nav" aria-label="Primary">
       <div class="brand-island" style="display:inline-flex;align-items:center;gap:0.55rem;flex-shrink:0;padding-right:0.75rem;border-right:1px solid rgba(255,255,255,0.12);margin-right:0.35rem">
@@ -128,7 +129,7 @@
         <img src="/assets/logo.jpg" width="88" height="88" alt="GrokLink OS logo" />
       </div>
       <div class="badge-row">
-        <span class="badge">v3.9.2 host/CI | MIT</span>
+        <span class="badge">v3.9.3 | MIT</span>
         <span class="badge soft">USB-stable</span>
         <span class="badge soft">Native | Not a Flipper fork</span>
         <span class="badge warn">Authorized research only</span>
@@ -180,7 +181,7 @@
           <div id="arch-detail" class="arch-detail" aria-live="polite"></div>
         </div>
         <figure class="arch-figure">
-          <img class="info-img" src="/assets/architecture.jpg?v=3.9.2" width="1200" height="675" alt="GrokLink OS 3.9.2 host/CI honesty architecture stack diagram" loading="lazy" />
+          <img class="info-img" src="/assets/architecture.jpg?v=3.9.3" width="1200" height="675" alt="GrokLink OS architecture stack diagram" loading="lazy" />
           <figcaption class="tiny muted">Static reference diagram (also interactive layers above).</figcaption>
         </figure>
       </div>
@@ -222,7 +223,7 @@
             </div>
           </div>
           <div>
-            <canvas id="policy-canvas" width="640" height="160" aria-label="Policy gate flowchart"></canvas>
+            <canvas id="policy-canvas" width="640" height="160" role="img" aria-label="Policy gate flowchart"></canvas>
             <div id="safety-log" class="sim-log" aria-live="polite"></div>
           </div>
         </div>
@@ -261,7 +262,7 @@
             <h3>Vault hash-chain demo</h3>
             <p class="tiny muted">Educational FNV-1a style chain in localStorage (integrity spirit of storage docs - not a crypto claim, not the device vault).</p>
             <div id="vault-root" class="mono-line">chain root: 00000000</div>
-            <canvas id="vault-canvas" width="640" height="90" aria-label="Vault chain visualization"></canvas>
+            <canvas id="vault-canvas" width="640" height="90" role="img" aria-label="Vault chain visualization"></canvas>
             <div id="vault-list" class="vault-list"></div>
             <button type="button" class="btn btn-sm secondary mt" id="btn-vault-clear">Clear browser vault mock</button>
           </div>
@@ -274,7 +275,7 @@
       <div class="card wizard-card">
         <div class="wiz-top">
           <div id="wiz-dots" class="wiz-dots" aria-hidden="true"></div>
-          <div id="wiz-progress" class="wiz-progress" role="progressbar" aria-valuemin="1" aria-valuemax="6" aria-valuenow="1">Step 1 / 6</div>
+          <div id="wiz-progress" class="wiz-progress" role="progressbar" aria-label="Quickstart step" aria-valuemin="1" aria-valuemax="6" aria-valuenow="1">Step 1 / 6</div>
         </div>
         <h3 id="wiz-title">1.</h3>
         <p id="wiz-body" class="muted"></p>
@@ -291,7 +292,7 @@
     <section id="roadmap" class="block">
       <div class="section-title">Roadmap timeline</div>
       <div id="roadmap-track" class="roadmap-track"></div>
-      <p class="tiny muted">v3.9.2 is host/CI honesty: GLKFS CRC, streaming append, honest SD probe, BLE tick no-op, PC bridge skips USB banners. Device DFU is not recut.</p>
+      <p class="tiny muted">v3.9.3 is a docs and site polish on the host/CI honesty cut (GLKFS CRC, honest SD probe, BLE tick no-op). Device DFU is not recut.</p>
     </section>
 
     <section id="docs" class="block">
@@ -401,7 +402,7 @@ groklink-os lab casefile --dir cases/ENG-001 --title "passive baseline" --hypoth
     </div>
 
     <footer class="site-footer">
-      <div>GrokLink OS 3.9.2 host/CI honesty | MIT | Pitchfork-and-Torch</div>
+      <div>GrokLink OS 3.9.3 | MIT | Pitchfork-and-Torch</div>
       <div class="footer-links">
         <a href="https://github.com/Pitchfork-and-Torch/GrokLink-OS" target="_blank" rel="noopener noreferrer">Source</a>
         <a href="https://github.com/Pitchfork-and-Torch/GrokLink-OS/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">License</a>
@@ -414,7 +415,7 @@ groklink-os lab casefile --dir cases/ENG-001 --title "passive baseline" --hypoth
 
 <div id="toast" class="toast" hidden role="status"></div>
 <script defer src="https://hits.jonbailey.xyz/c.js" data-site="groklink"></script>
-<script src="/app.js?v=3.9.2" defer></script>
+<script src="/app.js?v=3.9.3" defer></script>
 <script src="/i18n.js" defer></script>
 <script src="/projects-panel.js" defer></script>
 </body>

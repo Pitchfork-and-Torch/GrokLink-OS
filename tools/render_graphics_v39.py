@@ -1,6 +1,10 @@
-"""Render GrokLink OS 3.9.2 host/CI honesty marketing graphics from HTML templates."""
+"""Render current GrokLink OS marketing graphics from HTML templates.
+
+Reads VERSION. Set GLK_RENDER_IN_REPO=1 to skip copies outside the repo.
+"""
 from __future__ import annotations
 
+import os
 import shutil
 import subprocess
 import sys
@@ -12,6 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "docs" / "assets"
 LAND = ROOT / "landing" / "public"
 DESKTOP = Path.home() / "Desktop"
+VERSION = (ROOT / "VERSION").read_text(encoding="utf-8-sig").strip()
 
 
 def main() -> None:
@@ -26,8 +31,8 @@ def main() -> None:
     jobs = [
         ("tools/render_infographic.html", OUT / "product-infographic.png", ".poster", 1400, 2200, "png"),
         ("tools/render_architecture.html", OUT / "architecture-infographic.jpg", "body", 1600, 1000, "jpeg"),
-        ("tools/render_tweet_features.html", OUT / "tweet-features-v3.9.2.jpg", ".frame", 1200, 675, "jpeg"),
-        ("tools/render_tweet_features.html", OUT / "tweet-features-v3.9.2-1200.jpg", ".frame", 1200, 630, "jpeg"),
+        ("tools/render_tweet_features.html", OUT / f"tweet-features-v{VERSION}.jpg", ".frame", 1200, 675, "jpeg"),
+        ("tools/render_tweet_features.html", OUT / f"tweet-features-v{VERSION}-1200.jpg", ".frame", 1200, 630, "jpeg"),
     ]
 
     with sync_playwright() as p:
@@ -52,17 +57,21 @@ def main() -> None:
             page.close()
         browser.close()
 
+    card = OUT / f"tweet-features-v{VERSION}-1200.jpg"
     copies = [
         (OUT / "product-infographic.png", ROOT / "agent-skill" / "groklink-os" / "assets" / "GrokLink-OS-infographic.png"),
         (OUT / "product-infographic.png", LAND / "assets" / "infographic.png"),
         (OUT / "architecture-infographic.jpg", LAND / "assets" / "architecture.jpg"),
-        (OUT / "tweet-features-v3.9.2-1200.jpg", LAND / "og.jpg"),
-        (OUT / "tweet-features-v3.9.2-1200.jpg", LAND / "share-card.jpg"),
-        (OUT / "tweet-features-v3.9.2-1200.jpg", LAND / "assets" / "share-card.jpg"),
-        (OUT / "product-infographic.png", DESKTOP / "02-GrokLink" / "GrokLink-OS-infographic.png"),
-        (OUT / "tweet-features-v3.9.2-1200.jpg", DESKTOP / "GrokLink-tweet-ready" / "tweet-card-1200x630.jpg"),
-        (OUT / "product-infographic.png", DESKTOP / "02-GrokLink" / "GrokLink-OS-infographic-v3.9.2.png"),
+        (card, LAND / "og.jpg"),
+        (card, LAND / "share-card.jpg"),
+        (card, LAND / "assets" / "share-card.jpg"),
     ]
+    if os.environ.get("GLK_RENDER_IN_REPO") != "1":
+        copies.extend([
+            (OUT / "product-infographic.png", DESKTOP / "02-GrokLink" / "GrokLink-OS-infographic.png"),
+            (card, DESKTOP / "GrokLink-tweet-ready" / "tweet-card-1200x630.jpg"),
+            (OUT / "product-infographic.png", DESKTOP / "02-GrokLink" / f"GrokLink-OS-infographic-v{VERSION}.png"),
+        ])
     for src, dst in copies:
         if not src.exists():
             print("MISSING", src)
@@ -72,10 +81,10 @@ def main() -> None:
         print(f"COPY {src.name} -> {dst}")
 
     stamp = LAND / "assets" / "GRAPHICS-VERSION.txt"
-    stamp.write_text("3.9.2\n", encoding="utf-8", newline="\n")
+    stamp.write_text(VERSION + "\n", encoding="utf-8", newline="\n")
     print("STAMP", stamp)
 
-    jpg = OUT / "tweet-features-v3.9.2-1200.jpg"
+    jpg = card
     if jpg.exists():
         try:
             from PIL import Image
@@ -87,12 +96,14 @@ def main() -> None:
         except Exception as e:  # noqa: BLE001
             print("PNG twin skip", e)
 
+    if os.environ.get("GLK_RENDER_IN_REPO") == "1":
+        return
     tweet_dir = DESKTOP / "GrokLink-tweet-ready"
     tweet_dir.mkdir(parents=True, exist_ok=True)
     (tweet_dir / "tweet-body.txt").write_text(
-        "GrokLink OS 3.9.2 is a host/CI honesty cut.\n"
+        f"GrokLink OS {VERSION} is a docs and site polish on the host/CI honesty cut.\n"
         "\n"
-        "GLKFS CRC-on-read. Honest SD probe. BLE tick is a no-op. PC bridge skips USB banners.\n"
+        "Keyboard focus, mobile menu, and the public roadmap label are corrected.\n"
         "This tag does not recut DFU. Last packaged OsRadio is v3.8.0.\n"
         "Authorized research only. MIT.\n"
         "\n"
